@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="logo.png">
+<title>Weihnachtsgottesdienst · 24.12.2026 · Setlist</title>
+<style>
+  @font-face{font-family:'Inter';font-weight:400;font-style:normal;font-display:swap;src:url('fonts/inter-400.woff2') format('woff2')}
+  @font-face{font-family:'Inter';font-weight:500;font-style:normal;font-display:swap;src:url('fonts/inter-500.woff2') format('woff2')}
+  @font-face{font-family:'Inter';font-weight:700;font-style:normal;font-display:swap;src:url('fonts/inter-700.woff2') format('woff2')}
+  @font-face{font-family:'Inter';font-weight:900;font-style:normal;font-display:swap;src:url('fonts/inter-900.woff2') format('woff2')}
+  :root{
+    --bg:#0b1112; --warm:#f4efe4; --warm-2:#ebe4d5; --ink:#0b1112; --ink-2:#3a4446; --ink-dim:#6f7a7c;
+    --line:#d9d0bf; --accent:#65c1c2; --accent-deep:#2f8f91; --white:#ffffff;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0; background:var(--warm); color:var(--ink); font-family:'Inter',system-ui,sans-serif; font-size:16px; line-height:1.55}
+  a{color:inherit}
+  .eyebrow{display:flex; align-items:center; gap:.8rem; font-weight:700; font-size:.78rem; letter-spacing:.3em; text-transform:uppercase; color:var(--accent)}
+  .eyebrow::before{content:""; width:2.2rem; height:2px; background:currentColor}
+  em.k{font-style:italic; font-weight:400; color:var(--accent); text-transform:none; letter-spacing:-.02em}
+
+  .hero{background:var(--bg); color:var(--white); padding:clamp(2rem,6vw,4.5rem) clamp(1rem,5vw,4rem) clamp(2rem,5vw,3.5rem)}
+  .hero-in, .main{max-width:1100px; margin:0 auto}
+  .hero-top{display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:clamp(1.8rem,5vw,3.2rem)}
+  .hero-top img{width:56px; height:56px}
+  .hero h1{margin:.9rem 0 0; font-weight:900; text-transform:uppercase; font-size:clamp(2.6rem,9vw,6.5rem); line-height:.92; letter-spacing:-.04em}
+  .hero h1 em.k{display:block; font-size:.62em; margin-top:.12em}
+  .when{margin-top:1.4rem; font-weight:500; font-size:clamp(1rem,2vw,1.2rem); color:rgba(255,255,255,.85)}
+  .when b{font-weight:700; color:var(--white)}
+  .team{margin:1.8rem 0 0; display:grid; grid-template-columns:auto 1fr; gap:.45rem 1.6rem; max-width:760px}
+  .team dt{font-weight:700; font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--accent); padding-top:.2rem}
+  .team dd{margin:0; font-weight:500; color:rgba(255,255,255,.92)}
+  .main{padding:clamp(1.6rem,4vw,3rem) clamp(1rem,5vw,4rem) 4rem; max-width:calc(1100px + 2*clamp(1rem,5vw,4rem))}
+  .lead{font-size:clamp(1.05rem,1.6vw,1.2rem); color:var(--ink-2); max-width:62ch; margin:0 0 1.6rem}
+  .lead strong{color:var(--ink)}
+  .all{display:flex; align-items:center; gap:1rem; padding:1rem 1.3rem; background:var(--bg); color:var(--white); text-decoration:none; max-width:520px}
+  .all .m{display:grid; place-items:center; width:2.4rem; height:2.4rem; border-radius:50%; background:var(--accent); color:var(--bg); font-weight:900}
+  .all b{display:block; font-weight:700}
+  .all small{color:rgba(255,255,255,.7); font-size:.85rem}
+  .all:hover .m{background:var(--white)}
+  section{margin-top:clamp(2.4rem,5vw,3.6rem)}
+  .sec-head{display:flex; align-items:baseline; justify-content:space-between; gap:1rem; padding-bottom:.7rem; border-bottom:2px solid var(--ink)}
+  .sec-head h2{margin:0; font-weight:900; text-transform:uppercase; letter-spacing:-.03em; font-size:clamp(1.6rem,3.4vw,2.4rem); line-height:1}
+  .sec-head .meta{font-weight:500; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-dim); white-space:nowrap}
+  .row{display:grid; grid-template-columns:54px 40px 1fr 54px 96px 150px 92px; gap:.4rem 1rem; align-items:center; padding:.9rem 0; border-bottom:1px solid var(--line)}
+  .row .time{font-weight:500; font-size:.85rem; color:var(--ink-dim); font-variant-numeric:tabular-nums}
+  .row .num{font-weight:900; color:var(--accent-deep); font-variant-numeric:tabular-nums}
+  .row .t{font-weight:700; font-size:1.08rem; line-height:1.3}
+  .row .sub{margin-top:.1rem; font-size:.9rem; color:var(--ink-2)}
+  .tag{display:inline-block; margin-left:.4rem; padding:.05rem .45rem; font-size:.66rem; font-weight:700; letter-spacing:.16em; text-transform:uppercase; border:1px solid var(--ink-dim); color:var(--ink-dim); vertical-align:middle}
+  .row .key{font-weight:900; font-size:1.2rem}
+  .row .tempo{font-size:.85rem; color:var(--ink-2); line-height:1.3}
+  .row .tempo b{font-weight:700; color:var(--ink)}
+  .btns{display:flex; flex-wrap:wrap; gap:.3rem; justify-content:flex-end}
+  .btns a{font-weight:700; font-size:.7rem; letter-spacing:.12em; text-transform:uppercase; text-decoration:none; padding:.28rem .55rem; background:var(--ink); color:var(--white)}
+  .btns a.media{background:transparent; color:var(--ink); box-shadow:inset 0 0 0 1px var(--ink)}
+  .btns a:hover{background:var(--accent); color:var(--ink); box-shadow:none}
+  .none{color:var(--line)}
+  .row.talk{grid-template-columns:54px 40px 1fr auto; background:var(--warm-2); border-bottom:0; margin:.5rem 0; padding:.9rem 1rem .9rem 0}
+  .row.talk .time{padding-left:.9rem}
+  .row.talk .num{color:var(--accent-deep); font-size:1.1rem}
+  .row.talk .min{font-size:.8rem; color:var(--ink-dim); white-space:nowrap}
+  footer{margin-top:4rem; padding-top:1rem; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:1rem; flex-wrap:wrap; font-size:.78rem; letter-spacing:.12em; text-transform:uppercase; color:var(--ink-dim)}
+  @media (max-width:820px){
+    .row{grid-template-columns:46px 1fr auto; gap:.35rem .8rem}
+    .row .num{display:none}
+    .row .tempo{display:none}
+    .row .key{grid-column:3; grid-row:1; text-align:right}
+    .row .btns{grid-column:2 / span 2; justify-content:flex-start}
+    .row.talk{grid-template-columns:46px 1fr; padding-right:.8rem}
+    .row.talk .num, .row.talk .min{display:none}
+    .row.talk .time{padding-left:.6rem}
+  }
+
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-in">
+      <div class="hero-top">
+        <div class="eyebrow">EFG Freilassing · Lobpreis</div>
+        <img src="logo.png" alt="EFG Freilassing">
+      </div>
+      <h1>Setlist<em class="k">Heiligabend</em></h1>
+      <div class="when"><b>Weihnachtsgottesdienst</b> · Donnerstag · 24. Dezember 2026 · 16:00–17:04</div>
+      <dl class="team">
+        <dt>Lobpreisleitung</dt><dd>David Krexa · Karola Krexa · René Podesser · Sabrina Podesser</dd>
+        <dt>Band</dt><dd>Patrick Heinrich (angefragt) · Kilian Obertanner · Judith Bogusch</dd>
+        <dt>Begrüßung</dt><dd>Silvia Kraller</dd>
+        <dt>Ton</dt><dd>Walter Antosch</dd>
+        <dt>Beamer</dt><dd>Simon Rupp</dd>
+        <dt>Abschluss &amp; Segen</dt><dd>Lily</dd>
+      </dl>
+    </div>
+  </header>
+
+  <main class="main">
+    <p class="lead">Ablauf für unseren Weihnachtsgottesdienst. Alle Leadsheets sind direkt verlinkt – <strong>PDF</strong> öffnet das Blatt, <strong>YT</strong> / <strong>MP3</strong> die Referenz. Uhrzeiten sind aus den geplanten Dauern gerechnet.</p>
+
+    <a class="all" href="Setlist_Weihnachten_24_Dezember_2026.pdf" target="_blank">
+      <span class="m">↓</span>
+      <span><b>Alle Songs als ein PDF</b><small>13 Leadsheets · 17 Seiten · in Ablauf-Reihenfolge</small></span>
+    </a>
+
+    <section>
+      <div class="sec-head"><h2>Ankommen</h2><span class="meta">16:00 · 1 Song</span></div>
+      <div class="row">
+        <div class="time">16:00</div>
+        <div class="num">01</div>
+        <div><div class="t">Gloria in excelsis Deo</div><div class="sub">David · mit Band</div></div>
+        <div class="key">G</div>
+        <div class="tempo"><b>128</b> BPM 4/4</div>
+        <div class="btns"><a href="Gloria_in_excelsis_Deo_G.pdf" target="_blank">PDF</a><a href="Gloria_in_excelsis_Deo_Strings.pdf" target="_blank">Strings</a></div>
+        <div class="btns"><a class="media" href="https://www.youtube.com/watch?v=hKCaeR2ALqQ&amp;t=18s" target="_blank">YT</a><a class="media" href="GloriaInExcelsis_Strings.mp3" target="_blank">MP3</a></div>
+      </div>
+      <div class="row talk">
+        <div class="time">16:03</div>
+        <div class="num">→</div>
+        <div><div class="t">Begrüßung</div><div class="sub">Silvia Kraller</div></div>
+        <div class="min">ca. 2 min</div>
+      </div>
+      <div class="row talk">
+        <div class="time">16:05</div>
+        <div class="num">→</div>
+        <div><div class="t">Lesung 1 – Die Verheißung wird wahr</div><div class="sub">Lukas 1,26–38 (NGÜ)</div></div>
+        <div class="min">ca. 3 min</div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Songblock 1</h2><span class="meta">16:08 · 2 Songs</span></div>
+      <div class="row">
+        <div class="time">16:08</div>
+        <div class="num">02</div>
+        <div><div class="t">Here Comes Heaven</div><div class="sub">René und Sabrina ? · Ablauf wie im Original</div></div>
+        <div class="key">D</div>
+        <div class="tempo"><b>75</b> BPM 6/8</div>
+        <div class="btns"><a href="Here_Comes_Heaven_D.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><a class="media" href="https://www.youtube.com/watch?v=H0cJ3RmnXmY&amp;list=RDH0cJ3RmnXmY&amp;start_radio=1" target="_blank">YT</a></div>
+      </div>
+      <div class="row">
+        <div class="time">16:12</div>
+        <div class="num">03</div>
+        <div><div class="t">Gloria (Der Retter ist da)</div><div class="sub">René und Sabrina ?</div></div>
+        <div class="key">D</div>
+        <div class="tempo"><b>82</b> BPM 4/4 | 2/4</div>
+        <div class="btns"><a href="Gloria_Der_Retter_ist_da_D.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><a class="media" href="https://www.youtube.com/watch?v=ZfdeciMkA-4&amp;list=RDZfdeciMkA-4&amp;start_radio=1" target="_blank">YT</a></div>
+      </div>
+      <div class="row talk">
+        <div class="time">16:18</div>
+        <div class="num">→</div>
+        <div><div class="t">Lesung 2 – Die Geburt des Retters</div><div class="sub">Lukas 2,1–7 (NGÜ)</div></div>
+        <div class="min">ca. 4 min</div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Songblock 2</h2><span class="meta">16:22 · 3 Songs</span></div>
+      <div class="row">
+        <div class="time">16:22</div>
+        <div class="num">04</div>
+        <div><div class="t">Hosianna in der Höh</div><div class="sub">David</div></div>
+        <div class="key">A</div>
+        <div class="tempo"><b>74</b> BPM 4/4+2/4</div>
+        <div class="btns"><a href="Hosianna_in_der_Hoeh_A.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row">
+        <div class="time">16:27</div>
+        <div class="num">05</div>
+        <div><div class="t">Eine Krippe als Wiege</div><div class="sub">David · Away In A Manger · Demo im Leadsheets-Ordner · 73 BPM</div></div>
+        <div class="key">F</div>
+        <div class="tempo"><b>73</b> BPM 3/4</div>
+        <div class="btns"><a href="Eine_Krippe_als_Wiege_F.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row">
+        <div class="time">16:30</div>
+        <div class="num">06</div>
+        <div><div class="t">Gloria (Dieses Lob)</div><div class="sub">David</div></div>
+        <div class="key">F</div>
+        <div class="tempo"><b>78</b> BPM 4/4</div>
+        <div class="btns"><a href="Gloria_Dieses_Lob_F.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row talk">
+        <div class="time">16:35</div>
+        <div class="num">→</div>
+        <div><div class="t">Lesung 3 – Die himmlische Botschaft an die Hirten</div><div class="sub">Lukas 2,8–20 (NGÜ)</div></div>
+        <div class="min">ca. 4 min</div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Songblock 3</h2><span class="meta">16:39 · 4 Songs</span></div>
+      <div class="row">
+        <div class="time">16:39</div>
+        <div class="num">07</div>
+        <div><div class="t">Go Tell It on the Mountain</div><div class="sub">David · nur Aku-Gitarre</div></div>
+        <div class="key">G</div>
+        <div class="tempo"><span class="none">—</span></div>
+        <div class="btns"><a href="Go_Tell_It_on_the_Mountain_G.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row">
+        <div class="time">16:42</div>
+        <div class="num">08</div>
+        <div><div class="t">Herbei o ihr Gläubigen<span class="tag">optional</span></div></div>
+        <div class="key">G</div>
+        <div class="tempo"><b>86</b> BPM 4/4</div>
+        <div class="btns"><a href="Herbei_o_ihr_Glaeubigen_G.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row">
+        <div class="time">16:42</div>
+        <div class="num">09</div>
+        <div><div class="t">Heilig für immer</div><div class="sub">David &amp; Karola · nur PreChorus + Chorus, Deutsch mit Band</div></div>
+        <div class="key">G</div>
+        <div class="tempo"><b>72</b> BPM 4/4</div>
+        <div class="btns"><a href="Heilig_fuer_immer_G.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+      <div class="row">
+        <div class="time">16:44</div>
+        <div class="num">10</div>
+        <div><div class="t">O Heilge Nacht</div><div class="sub">David</div></div>
+        <div class="key">C</div>
+        <div class="tempo"><b>90</b> BPM 6/8</div>
+        <div class="btns"><a href="O_Heilge_Nacht_C.pdf" target="_blank">PDF</a><a href="O_Heilge_Nacht_PDF_2.pdf" target="_blank">PDF 2</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+    </section>
+    <section>
+      <div class="sec-head"><h2>Abschluss</h2><span class="meta">16:50 · 1 Song</span></div>
+      <div class="row talk">
+        <div class="time">16:50</div>
+        <div class="num">→</div>
+        <div><div class="t">Abschlussworte &amp; Segen</div><div class="sub">Lily</div></div>
+        <div class="min">ca. 8 min</div>
+      </div>
+      <div class="row">
+        <div class="time">16:58</div>
+        <div class="num">11</div>
+        <div><div class="t">Freue dich Welt (Kommt und seht)</div><div class="sub">Karola oder Sabrina · wie auf der Aufnahme (1:1)</div></div>
+        <div class="key">G</div>
+        <div class="tempo"><span class="none">—</span></div>
+        <div class="btns"><a href="Freue_dich_Welt_Kommt_und_seht_G.pdf" target="_blank">PDF</a></div>
+        <div class="btns"><span class="none">—</span></div>
+      </div>
+    </section>
+
+    <footer>
+      <span>EFG Freilassing · Lobpreis</span>
+      <span>Weihnachtsgottesdienst · 24.12.2026</span>
+    </footer>
+  </main>
+</body>
+</html>
